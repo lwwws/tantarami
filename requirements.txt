@@ -1,0 +1,16 @@
+# Core numerical and image processing
+numpy>=2.0.0,<3.0.0
+opencv-python>=4.8.0
+mss>=9.0.0
+
+# Input handling
+pynput>=1.7.6
+
+# GUI framework
+PyQt5>=5.15.0
+
+# Deep learning (CUDA 12.1)
+# Note: Install PyTorch separately based on your system:
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+torch>=2.0.0
+torchvision>=0.15.0
